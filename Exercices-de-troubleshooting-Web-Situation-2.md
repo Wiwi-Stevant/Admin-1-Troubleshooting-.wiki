@@ -7,6 +7,13 @@
 
 ## 2. Collecte des symptômes
 ### Liste des outils :
+* WireShark
+* Logs des différents services
+* nano
+* links
+* netstat -nltpu
+* ps -A
+
 
 ## 3. Identification et description du problème
 
