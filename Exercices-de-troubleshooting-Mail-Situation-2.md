@@ -1,4 +1,4 @@
-# Labo Admin I 2024 troubleshooting dns situation 1
+# Exercices de troubleshooting Mail Situation 2
 * Auteur(s) : STEVANT William
 * Date : 13/12/25
 * Usage des IAGs : Reverso pour la correction de l'orthographe.
