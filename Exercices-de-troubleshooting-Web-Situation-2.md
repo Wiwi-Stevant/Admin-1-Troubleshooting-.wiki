@@ -9,6 +9,8 @@ L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depui
 
 Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre, la page d'accueil est bel et bien accessible via http://www.woodytoys.lab/index.html.  Le blog, quant à lui, ne semble pas touché par la même bizarrerie.
 
+### Schéma de l'infrastructure de Woodytoys : 
+
 ### Comment réalisé le bug : 
 
 ## 2. Collecte des symptômes
