@@ -4,6 +4,12 @@
 * Usage des IAGs : Reverso pour la correction de l'orthographe.
 
 ## 1. Bug Report
+### Contexte : 
+L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depuis la dernière maintenance, effectuée à nouveau par le même stagiaire que précédemment.  Le serveur gère toujours deux sites : le site www.woodytoys.lab et le site blog.woodytoys.lab.  
+
+Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre, la page d'accueil est bel et bien accessible via http://www.woodytoys.lab/index.html.  Le blog, quant à lui, ne semble pas touché par la même bizarrerie.
+
+### Comment réalisé le bug : 
 
 ## 2. Collecte des symptômes
 ### Liste des outils :
@@ -14,6 +20,8 @@
 * netstat -nltpu
 * ps -A
 
+### Analyse du trafic : 
+Je commence par lancer une capture WireShark pour pouvoir analyser le trafic des différentes actions que je vais réaliser par la suite et voire les potentiels erreurs.
 
 ## 3. Identification et description du problème
 
