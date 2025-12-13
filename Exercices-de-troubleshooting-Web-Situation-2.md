@@ -1,4 +1,4 @@
-# Exercices de troubleshooting Mail Situation 2
+# Exercices de troubleshooting Web Situation 2
 * Auteur(s) : STEVANT William
 * Date : 13/12/25
 * Usage des IAGs : Reverso pour la correction de l'orthographe.
