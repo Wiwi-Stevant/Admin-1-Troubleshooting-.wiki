@@ -19,6 +19,8 @@ Une fois tout les appareils allumé on peux démarrer tout les services nécessa
 * DNS : pour l'allumé nous devons écrire `named -g` dans le serveur résolveur et SOA. le `-g` nous sert a voir les logs
 * Web : pour l'allumé nous devons écrire `apache2ctl start` dans le terminal du serveur Web
 
+Une fois tous les services allumé on peut tester de faire un ping vers `blog.woodytoys.lab` et `http://www.woodytoys.lab`.
+
 ## 2. Collecte des symptômes
 ### Liste des outils :
 * WireShark
