@@ -22,10 +22,12 @@ Une fois tout les appareils allumé on peux démarrer tout les services nécessa
 Une fois tous les services allumé on peut essayer de se rendre sur blog.woodytoys.lab et www.woodytoys.lab via le navigateur links (`links http://blog.woodytoys.lab` et `links http://www.woodytoys.lab`).
 * blog.woodytoys.lab
 <img width="410" height="217" alt="Screenshot 2025-12-14 181820" src="https://github.com/user-attachments/assets/eddb8a2f-6a92-4872-bfdb-43d4049124f4" />  
+
 Le blog s'affiche bien.
 
 * `www.woodytoys.lab`
 <img width="572" height="188" alt="Screenshot 2025-12-14 181932" src="https://github.com/user-attachments/assets/f665a216-ecb4-48a9-9a20-85b4f3fe31f5" />  
+
 Nous avons une erreur `404 : Not Found`
 
 ## 2. Collecte des symptômes
