@@ -13,6 +13,11 @@ Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre,
 <img width="872" height="678" alt="Screenshot 2025-12-14 164418" src="https://github.com/user-attachments/assets/b8d87b2f-35ee-404b-b82d-bc9d6b2a693b" />
 
 ### Comment réalisé le bug : 
+Tout d'abord, il faut commencer par allumé tous les appareils de la simulation GNS3 en appuient sur la fleche verte.  
+Une fois tout les appareils allumé on peux démarrer tout les services nécessaires :
+* DHCP : pour l'allumé nous devons écrire `dhcpd -d` dans le terminal du serveur DHCP
+* DNS : pour l'allumé nous devons écrire `named -g` dans le serveur résolveur et SOA. le `-g` nous sert a voir les logs
+* Web : pour l'allumé nous devons écrire `apache2ctl start` dans le terminal du serveur Web
 
 ## 2. Collecte des symptômes
 ### Liste des outils :
