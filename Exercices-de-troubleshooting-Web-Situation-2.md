@@ -41,13 +41,9 @@ Nous avons une erreur `404 : Not Found`
 
 ### Analyse du trafic : 
 Je commence par lancer une capture WireShark pour pouvoir analyser le trafic des différentes actions que je vais réaliser par la suite et voire les potentiels erreurs.  
-Une fois la capture lancée, je réessaye de me rendre sur le site de Woodytoys `links blog.woodytoys.lab` et `links www.woodytoys.lab`
+Une fois la capture lancée, je réessaye de me rendre sur le site de Woodytoys `links www.woodytoys.lab`.
+<img width="1493" height="828" alt="image" src="https://github.com/user-attachments/assets/d5551c76-2c6f-4ba2-93c7-b721f89aabf9" />
 
-
-
-
-
-je tente de faire `ping blog.woodytoys.lab` et `ping http://www.woodytoys.lab`
 
 ## 3. Identification et description du problème
 
