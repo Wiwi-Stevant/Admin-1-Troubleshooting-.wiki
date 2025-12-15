@@ -20,7 +20,7 @@ Une fois tous les appareils allumés, on peut démarrer tous les services néces
 * Web : pour l'allumer, nous devons tout d'abord exécuter le script `repair-config.sh` qui se trouve dans `/etc/apache2`. Une fois fait, nous pouvons écrire `apache2ctl start` dans le terminal du serveur Web pour démarrer Apache.
 
 Une fois tous les services allumé on peut essayer de se rendre sur blog.woodytoys.lab et www.woodytoys.lab via le navigateur links (`links http://blog.woodytoys.lab` et `links http://www.woodytoys.lab`).
-* blog.woodytoys.lab
+* `http://blog.woodytoys.lab`
 <img width="410" height="217" alt="Screenshot 2025-12-14 181820" src="https://github.com/user-attachments/assets/eddb8a2f-6a92-4872-bfdb-43d4049124f4" />  
 
 Le blog s'affiche bien.
