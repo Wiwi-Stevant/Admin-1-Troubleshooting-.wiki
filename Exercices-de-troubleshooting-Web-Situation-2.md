@@ -15,9 +15,9 @@ Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre,
 ### Comment réalisé le bug : 
 Tout d'abord, il faut commencer par allumer tous les appareils de la simulation GNS3 en appuyant sur la flèche verte.  
 Une fois tous les appareils allumés, on peut démarrer tous les services nécessaires :
-* DHCP : pour l'allumer, nous devons écrire `dhcpd -d` dans le terminal du serveur DHCP
-* DNS : pour l'allumer, nous devons écrire `named -g` dans le serveur résolveur et SOA. le `-g` nous sert à voir les logs
-* Web : pour l'allumer, nous devons tout d'abord exécuter le script `repair-config.sh` qui se trouve dans `/etc/apache2`. Une fois fait, nous pouvons écrire `apache2ctl start` dans le terminal du serveur Web pour démarrer Apache.
+* **DHCP** : pour l'allumer, nous devons écrire `dhcpd -d` dans le terminal du serveur DHCP
+* **DNS** : pour l'allumer, nous devons écrire `named -g` dans le serveur résolveur et SOA. le `-g` nous sert à voir les logs
+* **Web** : pour l'allumer, nous devons tout d'abord exécuter le script `repair-config.sh` qui se trouve dans `/etc/apache2`. Une fois fait, nous pouvons écrire `apache2ctl start` dans le terminal du serveur Web pour démarrer Apache.
 
 Une fois tous les services allumé on peut essayer de se rendre sur blog.woodytoys.lab et www.woodytoys.lab via le navigateur links (`links http://blog.woodytoys.lab` et `links http://www.woodytoys.lab`).
 * `http://blog.woodytoys.lab`
