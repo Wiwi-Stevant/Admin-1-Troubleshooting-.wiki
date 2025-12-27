@@ -59,7 +59,7 @@ Cette fois-ci, nous allons retourner sur le site mais en précisant le chemin d'
 L'erreur vient donc du chemin d'accès renseigné par le Virtual Hosting.
 
 ## 3. Identification et description du problème
-Sur la base des différentes pistes trouvées, nous pouvons penser que le problème se trouve au niveau du Virtual Host de `www.woodytoys.lab`. Pour accéder au fichier de configuration, nous pouvons taper `nano /etc/apache2/sites-available/www-woodytoys.lab.conf`.
+Sur la base des différentes pistes trouvées, nous pouvons penser que le problème se trouve au niveau du Virtual Host de `www.woodytoys.lab`. Pour accéder au fichier de configuration, nous pouvons taper `nano /etc/apache2/sites-available/www-woodytoys-lab.conf`.
 ```conf
 <VirtualHost *:80>
         ServerName www.woodytoys.lab
