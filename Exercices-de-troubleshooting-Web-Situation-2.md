@@ -74,8 +74,10 @@ Sur la base des différentes pistes trouvées, nous pouvons penser que le probl�
 ```
 Nous pouvons constater que c'est bien le port 80 qui est utilisé, donc il n'y a pas d'erreur à ce niveau-là.  Ensuite nous pouvons enquêter sur la piste du mauvais chemin d'accès. Pour cela, nous pouvons nous rendre dans le dossier : `DocumentRoot` (`cd /var/www/html/www`).  
 Une fois dans le dossier, nous pouvons faire un `ls` pour voir les différents fichiers se trouvant dans le dossier.
-```conf
+```sh
+root@www:/var/www/html/www# ls
 index.html
+
 ```
 Un seul fichier se trouve dans le dossier et il n'y a même pas le fichier `home.html` cité dans la configuration du Virtual Host.   
 
