@@ -20,7 +20,7 @@ pour faire un nouveau paragraphe il faut laisser une ligne vide
 pour retourner a la ligne sans faire un nouveau paragraphe il suffit de faire un double espace a la fin de la ligne précédente 
 
 # pour faire des ligne / espace code : 
-pour un simple petit bout de code il faut faire ` `print("truc")` ` -> `print("truc")`
+pour un simple petit bout de code il faut faire `print("truc")` -> `print("truc")`
 et pour des bloque il faut faire un triple ` puis retours a la ligne et refermer par trois. si on veux mettre de la couleur on peux écrire le nom du language juste apres les 3 premiers ```
 ```py
 a= True
