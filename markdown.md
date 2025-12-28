@@ -27,3 +27,20 @@ a= True
 if a : 
     print(b)
 ```
+
+# ligne : 
+il faut faire `***`
+
+***
+
+# tableaux : 
+```md
+| premiere colone | alignement a gauche | alignement au centre | alignement a droite |
+| ----------- | :----------- | :-----------: | -----------: |
+| truc| gauche | centre | droite |
+| truc 2| ... | ... | ... |
+```
+| premiere colone | alignement a gauche | alignement au centre | alignement a droite |
+| ----------- | :----------- | :-----------: | -----------: |
+| truc| gauche | centre | droite |
+| truc 2| ... | ... | ... |
