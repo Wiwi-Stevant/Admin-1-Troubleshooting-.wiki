@@ -44,3 +44,10 @@ il faut faire `***`
 | ----------- | :----------- | :-----------: | -----------: |
 | truc| gauche | centre | droite |
 | truc 2| ... | ... | ... |
+
+# mettre une image : 
+faut juste drag and drop ou coller l'image 
+
+# mettre un lien : 
+`[text](url)`
+[lien vers le wiki](https://github.com/Wiwi-Stevant/Admin-1-Troubleshooting-/wiki/markdown)
